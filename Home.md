@@ -8,8 +8,12 @@ BackEnd - MEAN(Mongodb, Express, Angular.js, Node.js) Stack
 FrontEnd  - ionic
 
 # 시스템 구성 및 아키텍처
+![System](https://cloud.githubusercontent.com/assets/6895272/8147555/5d75034e-12ab-11e5-8567-44e7444aa9fc.png)
+Backend service는 정기적으로 기상청으로부터 날씨 정보를 가지고 와서 MongoDB에 저장한다.
+Frontend application은 JWT을 사용하여 Server에 로그인하여 날씨정보를 가지고 간다.
 
 # 메뉴 구성
+![Main Menu](https://cloud.githubusercontent.com/assets/6895272/8147561/9a8aed2a-12ab-11e5-8157-1c3b73ee2bab.png)
 오늘 날씨/주간 날씨
 자외선,미세먼지 기타정보
 알림 설정
