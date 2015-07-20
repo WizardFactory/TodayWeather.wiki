@@ -1,0 +1,1 @@
+[javascript style guide](https://github.com/WizardFactory/javascript-style-guide)
