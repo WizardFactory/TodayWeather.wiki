@@ -12,7 +12,7 @@ Welcome to the TodayWeather wiki!
 
 # 개발환경 및 개발언어
 * BackEnd - MEAN(Mongodb, Express, Angular.js, Node.js) Stack
-* FrontEnd - ionic/tizen mobile web app
+* FrontEnd - ionic mobile web app
 
 # 시스템 구성 및 아키텍처
 Node.js와 MongoDB를 활용한 빠르고 안정적인 서비스 생산
